@@ -1,5 +1,5 @@
 {
-  "exported": "2026-11-28T17:38:13.414Z",
+  "exported": "2026-11-28T20:59:03.735Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -24759,6 +24759,33 @@
             "insulin": 12
           },
           "time": "20:19",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2026-11-28": [
+        {
+          "id": "m_1795887497687_i9w9w",
+          "name": "Pepperoni Pizza",
+          "macros": {
+            "protein": 52,
+            "fiber": 3,
+            "carbs": 98,
+            "calories": 1080,
+            "fat": 52,
+            "satFat": 24,
+            "sodium": 2400,
+            "sugar": 10,
+            "calcium": 720,
+            "vitD": 0,
+            "insulin": 12
+          },
+          "time": "11:24",
           "starred": false,
           "doseLog": {
             "preBolus": "10min",
