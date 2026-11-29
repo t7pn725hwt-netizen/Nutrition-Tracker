@@ -1,5 +1,5 @@
 {
-  "exported": "2026-11-29T17:03:06.379Z",
+  "exported": "2026-11-29T18:39:41.579Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -24871,6 +24871,33 @@
           "starred": false,
           "doseLog": {
             "bsAtDose": 267
+          }
+        }
+      ],
+      "2026-11-29": [
+        {
+          "id": "m_1795971796468_s1rg1",
+          "name": "**5 Eggs + 4oz Cheddar + 10 Small Cherry Tomatoes**",
+          "macros": {
+            "protein": 59,
+            "fiber": 2,
+            "carbs": 10,
+            "calories": 845,
+            "fat": 63,
+            "satFat": 32,
+            "sodium": 1050,
+            "sugar": 4,
+            "calcium": 934,
+            "vitD": 1,
+            "insulin": 3
+          },
+          "time": "11:03",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
           }
         }
       ]
