@@ -1,5 +1,5 @@
 {
-  "exported": "2026-11-29T01:34:03.143Z",
+  "exported": "2026-11-29T02:59:05.584Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -24850,6 +24850,28 @@
           },
           "time": "18:15",
           "starred": false
+        },
+        {
+          "id": "m_1795916048200_wplmw",
+          "name": "Humalog Correction",
+          "macros": {
+            "protein": 0,
+            "fiber": 0,
+            "carbs": 0,
+            "calories": 0,
+            "fat": 0,
+            "satFat": 0,
+            "sodium": 0,
+            "sugar": 0,
+            "calcium": 0,
+            "vitD": 0,
+            "insulin": 4
+          },
+          "time": "19:34",
+          "starred": false,
+          "doseLog": {
+            "bsAtDose": 267
+          }
         }
       ]
     },
