@@ -1,5 +1,5 @@
 {
-  "exported": "2026-11-29T18:39:41.579Z",
+  "exported": "2026-11-29T21:36:38.451Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -24594,7 +24594,7 @@
             "insulin": 12
           },
           "time": "14:44",
-          "starred": false,
+          "starred": true,
           "doseLog": {
             "preBolus": "10min",
             "activityAfter": false,
@@ -24897,6 +24897,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1795977609029_qfonv",
+          "name": "Thanksgiving Plate: Turkey, Mashed Potatoes, Stuffing, Gravy, Corn",
+          "macros": {
+            "protein": 90,
+            "fiber": 9,
+            "carbs": 109,
+            "calories": 1280,
+            "fat": 53,
+            "satFat": 19,
+            "sodium": 2500,
+            "sugar": 10,
+            "calcium": 155,
+            "vitD": 1,
+            "insulin": 14
+          },
+          "time": "12:40",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 1.8,
             "bsAtDose": null
           }
         }
@@ -25427,6 +25452,23 @@
           "sugar": 17,
           "calcium": 255,
           "vitD": 0,
+          "insulin": 0
+        }
+      },
+      {
+        "id": "fav_1795977591789_ekx8p",
+        "name": "Thanksgiving Plate: Turkey, Mashed Potatoes, Stuffing, Gravy, Corn",
+        "macros": {
+          "protein": 90,
+          "fiber": 9,
+          "carbs": 109,
+          "calories": 1280,
+          "fat": 53,
+          "satFat": 19,
+          "sodium": 2500,
+          "sugar": 10,
+          "calcium": 155,
+          "vitD": 1,
           "insulin": 0
         }
       }
