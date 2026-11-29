@@ -1,5 +1,5 @@
 {
-  "exported": "2026-11-28T20:59:03.735Z",
+  "exported": "2026-11-29T00:15:16.311Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -24793,6 +24793,44 @@
             "iob": 0,
             "bsAtDose": null
           }
+        },
+        {
+          "id": "m_1795899548515_e2e9u",
+          "name": "Breaded Cod (6 pieces, 2oz each, 12oz total)",
+          "macros": {
+            "protein": 57,
+            "fiber": 2,
+            "carbs": 38,
+            "calories": 705,
+            "fat": 33,
+            "satFat": 6,
+            "sodium": 1350,
+            "sugar": 2,
+            "calcium": 60,
+            "vitD": 2.3,
+            "insulin": 3
+          },
+          "time": "14:59",
+          "starred": false
+        },
+        {
+          "id": "m_1795908231450_pc49h",
+          "name": "Optimum Nutrition Protein half",
+          "macros": {
+            "protein": 24,
+            "fiber": 0,
+            "carbs": 8,
+            "calories": 240,
+            "fat": 3,
+            "satFat": 2,
+            "sodium": 260,
+            "sugar": 2,
+            "calcium": 260,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "17:23",
+          "starred": false
         }
       ]
     },
