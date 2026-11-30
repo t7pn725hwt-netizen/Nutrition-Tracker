@@ -1,5 +1,5 @@
 {
-  "exported": "2026-11-29T23:15:56.425Z",
+  "exported": "2026-11-30T01:41:44.311Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -24922,6 +24922,56 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 1.8,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1795994168672_53l9x",
+          "name": "Kirkland chicken nugs 12",
+          "macros": {
+            "protein": 48,
+            "fiber": 0,
+            "carbs": 33,
+            "calories": 480,
+            "fat": 18,
+            "satFat": 3,
+            "sodium": 1770,
+            "sugar": 6,
+            "calcium": 0,
+            "vitD": 0,
+            "insulin": 13
+          },
+          "time": "17:16",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1795994257030_x85qu",
+          "name": "Mashed Potatoes (~1 cup, with butter and milk)",
+          "macros": {
+            "protein": 4,
+            "fiber": 3,
+            "carbs": 34,
+            "calories": 240,
+            "fat": 10,
+            "satFat": 6,
+            "sodium": 600,
+            "sugar": 2,
+            "calcium": 50,
+            "vitD": 0.2,
+            "insulin": 0
+          },
+          "time": "17:17",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 12.9,
             "bsAtDose": null
           }
         }
