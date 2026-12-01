@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-01T00:38:07.813Z",
+  "exported": "2026-12-01T03:29:50.608Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25064,6 +25064,31 @@
           },
           "time": "15:59",
           "starred": false
+        },
+        {
+          "id": "m_1796085553058_27751",
+          "name": "Beer-Battered Fish (5 pieces, ~12oz total)",
+          "macros": {
+            "protein": 55,
+            "fiber": 2,
+            "carbs": 45,
+            "calories": 800,
+            "fat": 38,
+            "satFat": 7,
+            "sodium": 1500,
+            "sugar": 2,
+            "calcium": 70,
+            "vitD": 2.5,
+            "insulin": 7
+          },
+          "time": "18:39",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
         }
       ]
     },
