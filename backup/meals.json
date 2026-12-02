@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-02T20:18:01.123Z",
+  "exported": "2026-12-02T22:58:00.021Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25215,6 +25215,25 @@
             "iob": 0,
             "bsAtDose": null
           }
+        },
+        {
+          "id": "m_1796247146751_lg95h",
+          "name": "Sliced Turkey Breast 6oz",
+          "macros": {
+            "protein": 38,
+            "fiber": 0,
+            "carbs": 2,
+            "calories": 185,
+            "fat": 2,
+            "satFat": 0.5,
+            "sodium": 900,
+            "sugar": 1,
+            "calcium": 20,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "15:32",
+          "starred": false
         }
       ]
     },
