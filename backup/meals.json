@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-03T22:34:50.432Z",
+  "exported": "2026-12-04T00:28:07.705Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25369,6 +25369,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 2,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1796337307248_d6c9z",
+          "name": "Sushi",
+          "macros": {
+            "protein": 30,
+            "fiber": 13,
+            "carbs": 93,
+            "calories": 580,
+            "fat": 9,
+            "satFat": 0,
+            "sodium": 585,
+            "sugar": 16,
+            "calcium": 51,
+            "vitD": 1,
+            "insulin": 15
+          },
+          "time": "16:35",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0.9,
             "bsAtDose": null
           }
         }
