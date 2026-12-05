@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-05T17:52:08.894Z",
+  "exported": "2026-12-05T21:07:59.177Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25551,6 +25551,71 @@
             "activityAfter": false,
             "iob": 0,
             "bsAtDose": 144
+          }
+        }
+      ],
+      "2026-12-05": [
+        {
+          "id": "m_1796493134517_uvt7u",
+          "name": "**5 Eggs + 4oz Cheddar + 10 Small Cherry Tomatoes**",
+          "macros": {
+            "protein": 50,
+            "fiber": 2,
+            "carbs": 10,
+            "calories": 845,
+            "fat": 63,
+            "satFat": 32,
+            "sodium": 1050,
+            "sugar": 4,
+            "calcium": 934,
+            "vitD": 1,
+            "insulin": 0
+          },
+          "time": "11:52",
+          "starred": false
+        },
+        {
+          "id": "m_1796493139392_0t8l7",
+          "name": "1 Medium Avocado",
+          "macros": {
+            "protein": 3,
+            "fiber": 10,
+            "carbs": 12,
+            "calories": 240,
+            "fat": 22,
+            "satFat": 3,
+            "sodium": 11,
+            "sugar": 1,
+            "calcium": 18,
+            "vitD": 0,
+            "insulin": 6
+          },
+          "time": "11:52",
+          "starred": false
+        },
+        {
+          "id": "m_1796500607217_jjd9y",
+          "name": "Frozen Pizza (2/3 pizza) + 3oz Cheddar",
+          "macros": {
+            "protein": 53,
+            "fiber": 2,
+            "carbs": 74,
+            "calories": 1005,
+            "fat": 56,
+            "satFat": 29,
+            "sodium": 1840,
+            "sugar": 8,
+            "calcium": 1120,
+            "vitD": 1.7,
+            "insulin": 9
+          },
+          "time": "13:56",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 3,
+            "bsAtDose": null
           }
         }
       ]
