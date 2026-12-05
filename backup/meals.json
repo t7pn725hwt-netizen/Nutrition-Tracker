@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-04T23:04:43.288Z",
+  "exported": "2026-12-05T03:27:20.948Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25508,6 +25508,25 @@
             "iob": 1.2,
             "bsAtDose": null
           }
+        },
+        {
+          "id": "m_1796425492594_xv0zb",
+          "name": "Optimum Nutrition Protein",
+          "macros": {
+            "protein": 38,
+            "fiber": 0,
+            "carbs": 8,
+            "calories": 240,
+            "fat": 3,
+            "satFat": 2,
+            "sodium": 260,
+            "sugar": 2,
+            "calcium": 260,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "17:04",
+          "starred": false
         }
       ]
     },
