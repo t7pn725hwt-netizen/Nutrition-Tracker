@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-06T00:37:22.798Z",
+  "exported": "2026-12-06T01:42:00.058Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25615,6 +25615,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 3,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1796517789323_f1ibu",
+          "name": "8oz Chicken + Medium Baked Potato with Butter + Broccoli",
+          "macros": {
+            "protein": 78,
+            "fiber": 9,
+            "carbs": 48,
+            "calories": 685,
+            "fat": 19,
+            "satFat": 10,
+            "sodium": 500,
+            "sugar": 4,
+            "calcium": 110,
+            "vitD": 0.3,
+            "insulin": 8
+          },
+          "time": "18:43",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
