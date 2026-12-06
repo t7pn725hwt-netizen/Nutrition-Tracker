@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-06T21:30:44.433Z",
+  "exported": "2026-12-06T23:33:03.722Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25665,6 +25665,109 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 6,
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2026-12-06": [
+        {
+          "id": "m_1796592649794_x2upc",
+          "name": "Pepperoni Pizza",
+          "macros": {
+            "protein": 52,
+            "fiber": 3,
+            "carbs": 98,
+            "calories": 1080,
+            "fat": 52,
+            "satFat": 24,
+            "sodium": 2400,
+            "sugar": 10,
+            "calcium": 720,
+            "vitD": 0,
+            "insulin": 12
+          },
+          "time": "11:30",
+          "starred": false
+        },
+        {
+          "id": "m_1796592665384_fnzha",
+          "name": "Optimum Nutrition Protein half",
+          "macros": {
+            "protein": 24,
+            "fiber": 0,
+            "carbs": 8,
+            "calories": 240,
+            "fat": 3,
+            "satFat": 2,
+            "sodium": 260,
+            "sugar": 2,
+            "calcium": 260,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "15:31",
+          "starred": false
+        },
+        {
+          "id": "m_1796596005229_a7px7",
+          "name": "1 Medium Avocado",
+          "macros": {
+            "protein": 3,
+            "fiber": 10,
+            "carbs": 12,
+            "calories": 240,
+            "fat": 22,
+            "satFat": 3,
+            "sodium": 11,
+            "sugar": 1,
+            "calcium": 18,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "16:26",
+          "starred": false
+        },
+        {
+          "id": "m_1796596010938_84lko",
+          "name": "1 Medium Avocado",
+          "macros": {
+            "protein": 3,
+            "fiber": 10,
+            "carbs": 12,
+            "calories": 240,
+            "fat": 22,
+            "satFat": 3,
+            "sodium": 11,
+            "sugar": 1,
+            "calcium": 18,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "16:26",
+          "starred": false
+        },
+        {
+          "id": "m_1796596023483_e9d3e",
+          "name": "2 Third-Pound Burger Patties with Cheese (no bun)",
+          "macros": {
+            "protein": 64,
+            "fiber": 0,
+            "carbs": 2,
+            "calories": 880,
+            "fat": 68,
+            "satFat": 30,
+            "sodium": 800,
+            "sugar": 0,
+            "calcium": 400,
+            "vitD": 0.4,
+            "insulin": 3
+          },
+          "time": "16:27",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
