@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-07T02:51:12.514Z",
+  "exported": "2026-12-07T03:56:14.719Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25763,6 +25763,31 @@
             "insulin": 3
           },
           "time": "16:27",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1796611885116_irwkm",
+          "name": "Wheat Thins (20 crackers) + 3oz Cheddar",
+          "macros": {
+            "protein": 24,
+            "fiber": 4,
+            "carbs": 29,
+            "calories": 520,
+            "fat": 34,
+            "satFat": 17,
+            "sodium": 790,
+            "sugar": 6,
+            "calcium": 638,
+            "vitD": 0.3,
+            "insulin": 8
+          },
+          "time": "20:51",
           "starred": false,
           "doseLog": {
             "preBolus": "10min",
