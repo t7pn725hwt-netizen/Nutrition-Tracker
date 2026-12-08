@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-08T23:57:27.061Z",
+  "exported": "2026-12-08T23:59:57.160Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25960,6 +25960,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 2.7,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1796774273430_s3hr2",
+          "name": "Chicken Bowl: Black Beans, Yellow Rice, Creamy Poblano Chicken, Guac, Salsa + 10 Tortilla Chips",
+          "macros": {
+            "protein": 59,
+            "fiber": 27,
+            "carbs": 117,
+            "calories": 1080,
+            "fat": 43,
+            "satFat": 13,
+            "sodium": 2110,
+            "sugar": 6,
+            "calcium": 230,
+            "vitD": 0.2,
+            "insulin": 14
+          },
+          "time": "17:57",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
