@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-08T18:07:23.209Z",
+  "exported": "2026-12-08T22:43:19.869Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25916,6 +25916,50 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1796753256728_e9oij",
+          "name": "Fairlife Nutrition Plan Shake (11.5oz, 30g protein)",
+          "macros": {
+            "protein": 30,
+            "fiber": 1,
+            "carbs": 4,
+            "calories": 150,
+            "fat": 2.5,
+            "satFat": 1.5,
+            "sodium": 230,
+            "sugar": 2,
+            "calcium": 500,
+            "vitD": 3,
+            "insulin": 0
+          },
+          "time": "12:07",
+          "starred": false
+        },
+        {
+          "id": "m_1796756069558_f7gcw",
+          "name": "Wheat Thins (20 crackers) + 5oz Cheddar + Summer Sausage (~3oz)",
+          "macros": {
+            "protein": 53,
+            "fiber": 4,
+            "carbs": 31,
+            "calories": 1050,
+            "fat": 80,
+            "satFat": 40,
+            "sodium": 2200,
+            "sugar": 7,
+            "calcium": 1040,
+            "vitD": 0.6,
+            "insulin": 6
+          },
+          "time": "12:54",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 2.7,
             "bsAtDose": null
           }
         }
