@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-08T00:15:43.990Z",
+  "exported": "2026-12-08T02:53:53.570Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -25864,6 +25864,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 1.6,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1796688998937_ax7o5",
+          "name": "2 Burger Patties (cheddar, mayo, BBQ sauce, no bun) + 2/3 Basket of Fries",
+          "macros": {
+            "protein": 67,
+            "fiber": 3,
+            "carbs": 49,
+            "calories": 1390,
+            "fat": 99,
+            "satFat": 35,
+            "sodium": 1600,
+            "sugar": 10,
+            "calcium": 410,
+            "vitD": 0.4,
+            "insulin": 8
+          },
+          "time": "18:16",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
