@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-09T15:32:54.551Z",
+  "exported": "2026-12-09T20:58:57.623Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26008,6 +26008,77 @@
           "starred": false,
           "doseLog": {
             "bsAtDose": 263
+          }
+        }
+      ],
+      "2026-12-09": [
+        {
+          "id": "m_1796830380139_330xj",
+          "name": "**5 Eggs + 4oz Cheddar + 10 Small Cherry Tomatoes**",
+          "macros": {
+            "protein": 59,
+            "fiber": 2,
+            "carbs": 10,
+            "calories": 845,
+            "fat": 63,
+            "satFat": 32,
+            "sodium": 1050,
+            "sugar": 4,
+            "calcium": 934,
+            "vitD": 1,
+            "insulin": 0
+          },
+          "time": "09:33",
+          "starred": false
+        },
+        {
+          "id": "m_1796830390924_waqd2",
+          "name": "1 Medium Avocado",
+          "macros": {
+            "protein": 3,
+            "fiber": 10,
+            "carbs": 12,
+            "calories": 240,
+            "fat": 22,
+            "satFat": 3,
+            "sodium": 11,
+            "sugar": 1,
+            "calcium": 18,
+            "vitD": 0,
+            "insulin": 3
+          },
+          "time": "09:33",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1796845523472_7mtdw",
+          "name": "Prosciutto & Brie Sandwich (large, on baguette)",
+          "macros": {
+            "protein": 49,
+            "fiber": 3,
+            "carbs": 79,
+            "calories": 870,
+            "fat": 41,
+            "satFat": 21,
+            "sodium": 3000,
+            "sugar": 4,
+            "calcium": 160,
+            "vitD": 0.3,
+            "insulin": 12
+          },
+          "time": "13:45",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
           }
         }
       ]
