@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-10T00:26:37.653Z",
+  "exported": "2026-12-10T00:30:05.007Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26099,6 +26099,31 @@
           },
           "time": "14:59",
           "starred": false
+        },
+        {
+          "id": "m_1796862456721_q7m2j",
+          "name": "Stuffed Pork Chop + Mashed Potatoes + Carrots",
+          "macros": {
+            "protein": 53,
+            "fiber": 7,
+            "carbs": 63,
+            "calories": 750,
+            "fat": 32,
+            "satFat": 13,
+            "sodium": 1550,
+            "sugar": 8,
+            "calcium": 115,
+            "vitD": 0.8,
+            "insulin": 12
+          },
+          "time": "18:27",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
         }
       ]
     },
