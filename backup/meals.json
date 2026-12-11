@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-11T18:09:46.187Z",
+  "exported": "2026-12-11T18:12:48.592Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26288,6 +26288,31 @@
           },
           "time": "11:00",
           "starred": false
+        },
+        {
+          "id": "m_1797012658624_xbt3f",
+          "name": "Wheat Thins (20 crackers) + 5oz Cheddar + Summer Sausage (~3oz)",
+          "macros": {
+            "protein": 53,
+            "fiber": 4,
+            "carbs": 31,
+            "calories": 1050,
+            "fat": 80,
+            "satFat": 40,
+            "sodium": 2200,
+            "sugar": 7,
+            "calcium": 1040,
+            "vitD": 0.6,
+            "insulin": 6
+          },
+          "time": "12:10",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 1.4,
+            "bsAtDose": null
+          }
         }
       ]
     },
