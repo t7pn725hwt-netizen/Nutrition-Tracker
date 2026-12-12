@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-11T21:09:37.025Z",
+  "exported": "2026-12-12T01:38:50.988Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26311,6 +26311,56 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 1.4,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797023390434_u787l",
+          "name": "Wheat Thins (20 crackers) + 5oz Cheddar + Summer Sausage (~3oz)",
+          "macros": {
+            "protein": 53,
+            "fiber": 4,
+            "carbs": 31,
+            "calories": 1050,
+            "fat": 80,
+            "satFat": 40,
+            "sodium": 2200,
+            "sugar": 7,
+            "calcium": 1040,
+            "vitD": 0.6,
+            "insulin": 5
+          },
+          "time": "15:09",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 1.5,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797037384735_k6bn8",
+          "name": "Beer-Battered Fish Fry (~7oz) + Potato Pancake + Fries",
+          "macros": {
+            "protein": 38,
+            "fiber": 7,
+            "carbs": 85,
+            "calories": 970,
+            "fat": 48,
+            "satFat": 9,
+            "sodium": 1490,
+            "sugar": 2,
+            "calcium": 80,
+            "vitD": 2,
+            "insulin": 12
+          },
+          "time": "18:50",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0.1,
             "bsAtDose": null
           }
         }
