@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-13T21:03:12.671Z",
+  "exported": "2026-12-13T21:04:16.371Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26514,6 +26514,33 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0.9,
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2026-12-13": [
+        {
+          "id": "m_1797195816510_rwhfb",
+          "name": "Trader Joe's Quiche (2/3 quiche) + 2 Chicken Sausages",
+          "macros": {
+            "protein": 58,
+            "fiber": 1,
+            "carbs": 42,
+            "calories": 980,
+            "fat": 64,
+            "satFat": 30,
+            "sodium": 2220,
+            "sugar": 4,
+            "calcium": 540,
+            "vitD": 2,
+            "insulin": 10
+          },
+          "time": "12:29",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
