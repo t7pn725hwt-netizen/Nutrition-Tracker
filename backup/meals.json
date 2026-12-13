@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-13T21:04:16.371Z",
+  "exported": "2026-12-13T21:23:42.987Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26541,6 +26541,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797195857634_wy96u",
+          "name": "Merkts Cold Pack Cheddar (5oz) + Wheat Thins (20)",
+          "macros": {
+            "protein": 25,
+            "fiber": 4,
+            "carbs": 41,
+            "calories": 615,
+            "fat": 41,
+            "satFat": 22,
+            "sodium": 1400,
+            "sugar": 15,
+            "calcium": 700,
+            "vitD": 0.2,
+            "insulin": 6
+          },
+          "time": "15:04",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 3.5,
             "bsAtDose": null
           }
         }
