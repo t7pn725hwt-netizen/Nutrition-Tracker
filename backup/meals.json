@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-14T22:22:31.895Z",
+  "exported": "2026-12-14T22:39:26.370Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26626,6 +26626,50 @@
             "insulin": 13
           },
           "time": "12:06",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797286953692_zai1p",
+          "name": "Optimum Nutrition Protein half",
+          "macros": {
+            "protein": 24,
+            "fiber": 0,
+            "carbs": 8,
+            "calories": 240,
+            "fat": 3,
+            "satFat": 2,
+            "sodium": 260,
+            "sugar": 2,
+            "calcium": 260,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "16:22",
+          "starred": false
+        },
+        {
+          "id": "m_1797287663328_l63ng",
+          "name": "2 Cheddar Burger Patties (no bun, mayo) + Medium Avocado + Fries",
+          "macros": {
+            "protein": 73,
+            "fiber": 15,
+            "carbs": 67,
+            "calories": 1750,
+            "fat": 132,
+            "satFat": 40,
+            "sodium": 1440,
+            "sugar": 2,
+            "calcium": 440,
+            "vitD": 0.4,
+            "insulin": 9
+          },
+          "time": "16:34",
           "starred": false,
           "doseLog": {
             "preBolus": "10min",
