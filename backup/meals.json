@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-15T17:58:56.300Z",
+  "exported": "2026-12-15T21:57:06.716Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26722,6 +26722,52 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0.2,
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2026-12-15": [
+        {
+          "id": "m_1797357554505_pogm2",
+          "name": "**5 Eggs + 4oz Cheddar + 10 Small Cherry Tomatoes**",
+          "macros": {
+            "protein": 59,
+            "fiber": 2,
+            "carbs": 10,
+            "calories": 845,
+            "fat": 63,
+            "satFat": 32,
+            "sodium": 1050,
+            "sugar": 4,
+            "calcium": 934,
+            "vitD": 1,
+            "insulin": 0
+          },
+          "time": "11:59",
+          "starred": false
+        },
+        {
+          "id": "m_1797357570544_f0mxl",
+          "name": "1 Medium Avocado",
+          "macros": {
+            "protein": 3,
+            "fiber": 10,
+            "carbs": 12,
+            "calories": 240,
+            "fat": 22,
+            "satFat": 3,
+            "sodium": 11,
+            "sugar": 1,
+            "calcium": 18,
+            "vitD": 0,
+            "insulin": 3
+          },
+          "time": "11:59",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
