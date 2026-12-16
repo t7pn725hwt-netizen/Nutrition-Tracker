@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-16T00:42:06.169Z",
+  "exported": "2026-12-16T02:04:14.118Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26763,6 +26763,31 @@
             "insulin": 3
           },
           "time": "11:59",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797381731279_4i0jh",
+          "name": "Qdoba Burrito Bowl: chicken, double black and pinto beans, ½ scoop white rice, cheese, queso, guac, plus about 1oz of chips",
+          "macros": {
+            "protein": 69,
+            "fiber": 35,
+            "carbs": 133,
+            "calories": 1175,
+            "fat": 42,
+            "satFat": 13,
+            "sodium": 3080,
+            "sugar": 6,
+            "calcium": 350,
+            "vitD": 0,
+            "insulin": 15
+          },
+          "time": "18:42",
           "starred": false,
           "doseLog": {
             "preBolus": "10min",
