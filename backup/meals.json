@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-16T18:40:37.194Z",
+  "exported": "2026-12-16T20:23:39.518Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26815,6 +26815,33 @@
           "time": "21:44",
           "starred": false,
           "doseLog": {
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2026-12-16": [
+        {
+          "id": "m_1797446441387_2qon8",
+          "name": "Turkey Sweet Potato Bowl (revised)",
+          "macros": {
+            "protein": 41,
+            "fiber": 12,
+            "carbs": 46,
+            "calories": 625,
+            "fat": 34,
+            "satFat": 10,
+            "sodium": 950,
+            "sugar": 11,
+            "calcium": 270,
+            "vitD": 0.3,
+            "insulin": 5
+          },
+          "time": "12:40",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
