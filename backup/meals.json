@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-16T23:38:56.400Z",
+  "exported": "2026-12-17T00:02:13.929Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26888,6 +26888,31 @@
           },
           "time": "17:28",
           "starred": false
+        },
+        {
+          "id": "m_1797465491496_29l6d",
+          "name": "2 Cheddar Burger Patties (no bun, mayo) + Medium Avocado + Fries",
+          "macros": {
+            "protein": 73,
+            "fiber": 15,
+            "carbs": 67,
+            "calories": 1750,
+            "fat": 132,
+            "satFat": 40,
+            "sodium": 1440,
+            "sugar": 2,
+            "calcium": 440,
+            "vitD": 0.4,
+            "insulin": 8
+          },
+          "time": "17:58",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 1.2,
+            "bsAtDose": null
+          }
         }
       ]
     },
