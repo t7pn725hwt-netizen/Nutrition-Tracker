@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-18T02:37:27.443Z",
+  "exported": "2026-12-18T03:39:34.366Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -26984,6 +26984,31 @@
           },
           "time": "18:30",
           "starred": false
+        },
+        {
+          "id": "m_1797561484792_iqci5",
+          "name": "TJ's Mandarin Orange Chicken (½ bag)",
+          "macros": {
+            "protein": 44,
+            "fiber": 2,
+            "carbs": 70,
+            "calories": 640,
+            "fat": 20,
+            "satFat": 4,
+            "sodium": 1140,
+            "sugar": 32,
+            "calcium": 20,
+            "vitD": 0.2,
+            "insulin": 14
+          },
+          "time": "19:01",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
         }
       ]
     },
