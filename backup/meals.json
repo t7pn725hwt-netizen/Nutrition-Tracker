@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-18T17:02:49.457Z",
+  "exported": "2026-12-18T18:34:31.574Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27032,6 +27032,33 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 3.3,
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2026-12-18": [
+        {
+          "id": "m_1797613374146_lstkm",
+          "name": "5 Eggs with Cheddar over Avocado",
+          "macros": {
+            "protein": 45,
+            "fiber": 10,
+            "carbs": 15,
+            "calories": 770,
+            "fat": 60,
+            "satFat": 19,
+            "sodium": 640,
+            "sugar": 2,
+            "calcium": 460,
+            "vitD": 5.7,
+            "insulin": 3
+          },
+          "time": "11:02",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
