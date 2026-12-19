@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-18T18:34:31.574Z",
+  "exported": "2026-12-19T01:05:11.519Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27059,6 +27059,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797618885869_404ys",
+          "name": "Fage  with Peanut Butter",
+          "macros": {
+            "protein": 37,
+            "fiber": 4.5,
+            "carbs": 18,
+            "calories": 450,
+            "fat": 27.5,
+            "satFat": 7,
+            "sodium": 179,
+            "sugar": 9,
+            "calcium": 332,
+            "vitD": 0,
+            "insulin": 6
+          },
+          "time": "12:34",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 1.8,
             "bsAtDose": null
           }
         }
