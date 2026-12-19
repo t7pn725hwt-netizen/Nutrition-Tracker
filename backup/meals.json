@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-19T17:23:16.192Z",
+  "exported": "2026-12-19T22:17:56.463Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27105,6 +27105,33 @@
           },
           "time": "19:05",
           "starred": false
+        }
+      ],
+      "2026-12-19": [
+        {
+          "id": "m_1797701001124_anhcn",
+          "name": "Steak Frittata + ½ Potatoes + Pancake w/ Syrup",
+          "macros": {
+            "protein": 62,
+            "fiber": 8,
+            "carbs": 111,
+            "calories": 1385,
+            "fat": 75,
+            "satFat": 29,
+            "sodium": 1500,
+            "sugar": 48,
+            "calcium": 430,
+            "vitD": 4.5,
+            "insulin": 15
+          },
+          "time": "11:23",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
         }
       ]
     },
