@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-19T22:17:56.463Z",
+  "exported": "2026-12-20T01:01:35.102Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27130,6 +27130,53 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797718682345_cmvu4",
+          "name": "Kopp's ½ KRK Burger + ½ Eggnog Shake + Junior Hot Fudge Sundae (revised)",
+          "macros": {
+            "protein": 40,
+            "fiber": 2,
+            "carbs": 108,
+            "calories": 1265,
+            "fat": 73,
+            "satFat": 35,
+            "sodium": 1200,
+            "sugar": 75,
+            "calcium": 590,
+            "vitD": 1.8,
+            "insulin": 12
+          },
+          "time": "16:18",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797727808351_2mwy3",
+          "name": "Humalog Correction",
+          "macros": {
+            "protein": 0,
+            "fiber": 0,
+            "carbs": 0,
+            "calories": 0,
+            "fat": 0,
+            "satFat": 0,
+            "sodium": 0,
+            "sugar": 0,
+            "calcium": 0,
+            "vitD": 0,
+            "insulin": 3
+          },
+          "time": "18:50",
+          "starred": false,
+          "doseLog": {
             "bsAtDose": null
           }
         }
