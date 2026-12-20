@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-20T05:29:54.615Z",
+  "exported": "2026-12-20T06:13:16.410Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27178,6 +27178,31 @@
           "starred": false,
           "doseLog": {
             "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797744724850_u885s",
+          "name": "Wheat Thins (20 pcs)",
+          "macros": {
+            "protein": 4,
+            "fiber": 4,
+            "carbs": 28,
+            "calories": 175,
+            "fat": 6,
+            "satFat": 0.5,
+            "sodium": 250,
+            "sugar": 5,
+            "calcium": 25,
+            "vitD": 0,
+            "insulin": 7
+          },
+          "time": "23:32",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": 196
           }
         }
       ]
