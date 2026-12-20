@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-20T20:11:20.704Z",
+  "exported": "2026-12-20T23:51:33.625Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27203,6 +27203,77 @@
             "activityAfter": false,
             "iob": 0,
             "bsAtDose": 196
+          }
+        }
+      ],
+      "2026-12-20": [
+        {
+          "id": "m_1797797485290_yc9dw",
+          "name": "Pepperoni Pizza",
+          "macros": {
+            "protein": 52,
+            "fiber": 3,
+            "carbs": 98,
+            "calories": 1080,
+            "fat": 52,
+            "satFat": 24,
+            "sodium": 2400,
+            "sugar": 10,
+            "calcium": 720,
+            "vitD": 0,
+            "insulin": 13
+          },
+          "time": "11:44",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797797503840_eo190",
+          "name": "Optimum Nutrition Protein half",
+          "macros": {
+            "protein": 24,
+            "fiber": 0,
+            "carbs": 8,
+            "calories": 240,
+            "fat": 3,
+            "satFat": 2,
+            "sodium": 260,
+            "sugar": 2,
+            "calcium": 260,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "14:11",
+          "starred": false
+        },
+        {
+          "id": "m_1797800787113_al2sv",
+          "name": "Pepperoni Pizza",
+          "macros": {
+            "protein": 52,
+            "fiber": 3,
+            "carbs": 98,
+            "calories": 1080,
+            "fat": 52,
+            "satFat": 24,
+            "sodium": 2400,
+            "sugar": 10,
+            "calcium": 720,
+            "vitD": 0,
+            "insulin": 9
+          },
+          "time": "15:06",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 2,
+            "bsAtDose": null
           }
         }
       ]
