@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-21T23:00:41.091Z",
+  "exported": "2026-12-22T01:30:41.723Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27364,6 +27364,50 @@
             "insulin": 0
           },
           "time": "16:18",
+          "starred": false
+        },
+        {
+          "id": "m_1797894050493_6xvwv",
+          "name": "2 Third-Pound Burger Patties with Cheese (no bun)",
+          "macros": {
+            "protein": 64,
+            "fiber": 0,
+            "carbs": 2,
+            "calories": 880,
+            "fat": 68,
+            "satFat": 30,
+            "sodium": 800,
+            "sugar": 0,
+            "calcium": 400,
+            "vitD": 0.4,
+            "insulin": 2
+          },
+          "time": "17:00",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797894056907_4v0hd",
+          "name": "1 Medium Avocado",
+          "macros": {
+            "protein": 3,
+            "fiber": 10,
+            "carbs": 12,
+            "calories": 240,
+            "fat": 22,
+            "satFat": 3,
+            "sodium": 11,
+            "sugar": 1,
+            "calcium": 18,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "17:00",
           "starred": false
         }
       ]
