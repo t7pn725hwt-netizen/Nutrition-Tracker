@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-23T05:09:00.900Z",
+  "exported": "2026-12-23T20:41:45.089Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27566,6 +27566,33 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 5,
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2026-12-23": [
+        {
+          "id": "m_1798046694290_dq6pm",
+          "name": "Kopp's KRK Burger + Scoop of Vanilla",
+          "macros": {
+            "protein": 60,
+            "fiber": 1,
+            "carbs": 79,
+            "calories": 1480,
+            "fat": 98,
+            "satFat": 40,
+            "sodium": 1970,
+            "sugar": 30,
+            "calcium": 600,
+            "vitD": 1.5,
+            "insulin": 12
+          },
+          "time": "11:24",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
