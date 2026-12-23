@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-22T23:56:23.288Z",
+  "exported": "2026-12-23T02:51:50.232Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27518,6 +27518,56 @@
           },
           "time": "17:12",
           "starred": false
+        },
+        {
+          "id": "m_1797983797205_ifx6j",
+          "name": "Avgolemono Soup (big bowl)",
+          "macros": {
+            "protein": 30,
+            "fiber": 1,
+            "carbs": 35,
+            "calories": 405,
+            "fat": 16,
+            "satFat": 4,
+            "sodium": 1900,
+            "sugar": 3,
+            "calcium": 60,
+            "vitD": 1,
+            "insulin": 7
+          },
+          "time": "17:56",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0.1,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1797987936730_bf4bn",
+          "name": "3 Spritz Cookies",
+          "macros": {
+            "protein": 2,
+            "fiber": 0,
+            "carbs": 23,
+            "calories": 190,
+            "fat": 10,
+            "satFat": 6,
+            "sodium": 75,
+            "sugar": 9,
+            "calcium": 5,
+            "vitD": 0.1,
+            "insulin": 3
+          },
+          "time": "19:05",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 5,
+            "bsAtDose": null
+          }
         }
       ]
     },
