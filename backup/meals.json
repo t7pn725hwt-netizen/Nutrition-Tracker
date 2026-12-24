@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-24T04:54:42.854Z",
+  "exported": "2026-12-24T17:34:55.366Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27618,6 +27618,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 2.1,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1798088097190_a1l9i",
+          "name": "2 Third-Pound Burger Patties with Cheese (no bun)",
+          "macros": {
+            "protein": 64,
+            "fiber": 0,
+            "carbs": 2,
+            "calories": 880,
+            "fat": 68,
+            "satFat": 30,
+            "sodium": 800,
+            "sugar": 0,
+            "calcium": 400,
+            "vitD": 0.4,
+            "insulin": 2
+          },
+          "time": "19:54",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
