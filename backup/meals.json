@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-25T00:32:59.626Z",
+  "exported": "2026-12-25T03:20:21.147Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27689,6 +27689,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0.8,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1798158783962_jlarm",
+          "name": "Reuben Panini + 5 Christmas Cookies",
+          "macros": {
+            "protein": 40,
+            "fiber": 5,
+            "carbs": 80,
+            "calories": 955,
+            "fat": 53,
+            "satFat": 26,
+            "sodium": 2125,
+            "sugar": 21,
+            "calcium": 440,
+            "vitD": 0.3,
+            "insulin": 14
+          },
+          "time": "18:33",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
