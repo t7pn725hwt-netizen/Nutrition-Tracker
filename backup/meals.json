@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-24T17:34:55.366Z",
+  "exported": "2026-12-25T00:32:59.626Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27643,6 +27643,52 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0,
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2026-12-24": [
+        {
+          "id": "m_1798133699447_w2xzk",
+          "name": "**5 Eggs + 4oz Cheddar + 10 Small Cherry Tomatoes**",
+          "macros": {
+            "protein": 59,
+            "fiber": 2,
+            "carbs": 10,
+            "calories": 845,
+            "fat": 63,
+            "satFat": 32,
+            "sodium": 1050,
+            "sugar": 4,
+            "calcium": 934,
+            "vitD": 1,
+            "insulin": 2
+          },
+          "time": "11:34",
+          "starred": false
+        },
+        {
+          "id": "m_1798142278237_9q6eg",
+          "name": "Tuna Crescent Bake (2 pieces)",
+          "macros": {
+            "protein": 39,
+            "fiber": 1,
+            "carbs": 50,
+            "calories": 770,
+            "fat": 46,
+            "satFat": 16,
+            "sodium": 1500,
+            "sugar": 9,
+            "calcium": 230,
+            "vitD": 1.5,
+            "insulin": 8
+          },
+          "time": "13:57",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0.8,
             "bsAtDose": null
           }
         }
