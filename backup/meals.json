@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-26T00:00:39.758Z",
+  "exported": "2026-12-26T00:08:31.430Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27763,6 +27763,31 @@
           "time": "15:21",
           "starred": false,
           "doseLog": {
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1798243443766_ffyy1",
+          "name": "Cowboy Caviar + Tortilla Chips",
+          "macros": {
+            "protein": 13,
+            "fiber": 16,
+            "carbs": 62,
+            "calories": 510,
+            "fat": 28,
+            "satFat": 4,
+            "sodium": 515,
+            "sugar": 9,
+            "calcium": 90,
+            "vitD": 0,
+            "insulin": 5
+          },
+          "time": "18:04",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 3.9,
             "bsAtDose": null
           }
         }
