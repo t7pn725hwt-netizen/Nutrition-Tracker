@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-27T22:46:15.971Z",
+  "exported": "2026-12-27T23:35:02.412Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28007,6 +28007,25 @@
             "iob": 0.4,
             "bsAtDose": null
           }
+        },
+        {
+          "id": "m_1798414031240_rz7xl",
+          "name": "Steamed Green Beans with Butter",
+          "macros": {
+            "protein": 4,
+            "fiber": 6,
+            "carbs": 14,
+            "calories": 130,
+            "fat": 8,
+            "satFat": 5,
+            "sodium": 60,
+            "sugar": 6,
+            "calcium": 60,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "17:27",
+          "starred": false
         }
       ]
     },
