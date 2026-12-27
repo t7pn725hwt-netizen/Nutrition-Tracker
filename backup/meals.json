@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-26T20:58:39.754Z",
+  "exported": "2026-12-27T01:16:19.362Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -27880,6 +27880,31 @@
           },
           "time": "13:52",
           "starred": false
+        },
+        {
+          "id": "m_1798318729330_3mr8a",
+          "name": "Ham, Carrots + Cheesy Potatoes",
+          "macros": {
+            "protein": 55,
+            "fiber": 6,
+            "carbs": 39,
+            "calories": 640,
+            "fat": 30,
+            "satFat": 13,
+            "sodium": 3300,
+            "sugar": 14,
+            "calcium": 200,
+            "vitD": 1.8,
+            "insulin": 6
+          },
+          "time": "14:58",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 2.5,
+            "bsAtDose": null
+          }
         }
       ]
     },
