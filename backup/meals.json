@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-27T23:35:02.412Z",
+  "exported": "2026-12-28T02:03:47.964Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28026,6 +28026,31 @@
           },
           "time": "17:27",
           "starred": false
+        },
+        {
+          "id": "m_1798414520029_1rish",
+          "name": "Kirkland chicken nugs 12",
+          "macros": {
+            "protein": 48,
+            "fiber": 0,
+            "carbs": 33,
+            "calories": 480,
+            "fat": 18,
+            "satFat": 3,
+            "sodium": 1770,
+            "sugar": 6,
+            "calcium": 0,
+            "vitD": 0,
+            "insulin": 5
+          },
+          "time": "17:35",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 3.7,
+            "bsAtDose": null
+          }
         }
       ]
     },
