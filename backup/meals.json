@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-29T04:21:51.433Z",
+  "exported": "2026-12-29T18:47:12.503Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28150,6 +28150,25 @@
           "doseLog": {
             "bsAtDose": null
           }
+        },
+        {
+          "id": "m_1798518116036_cn5ie",
+          "name": "Optimum Nutrition Protein half",
+          "macros": {
+            "protein": 24,
+            "fiber": 0,
+            "carbs": 8,
+            "calories": 240,
+            "fat": 3,
+            "satFat": 2,
+            "sodium": 260,
+            "sugar": 2,
+            "calcium": 260,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "22:21",
+          "starred": false
         }
       ]
     },
