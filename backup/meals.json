@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-29T21:31:08.628Z",
+  "exported": "2026-12-29T22:47:23.511Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28195,6 +28195,31 @@
             "activityAfter": false,
             "iob": 0,
             "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1798579892746_9qtdy",
+          "name": "Mint Chocolate Chip Ice Cream (Small Cup)",
+          "macros": {
+            "protein": 4,
+            "fiber": 1,
+            "carbs": 38,
+            "calories": 320,
+            "fat": 16,
+            "satFat": 10,
+            "sodium": 120,
+            "sugar": 30,
+            "calcium": 130,
+            "vitD": 0,
+            "insulin": 2
+          },
+          "time": "15:31",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 3.8,
+            "bsAtDose": 81
           }
         }
       ]
