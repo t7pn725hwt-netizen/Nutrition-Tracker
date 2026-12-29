@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-29T18:47:12.503Z",
+  "exported": "2026-12-29T21:31:08.628Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28169,6 +28169,33 @@
           },
           "time": "22:21",
           "starred": false
+        }
+      ],
+      "2026-12-29": [
+        {
+          "id": "m_1798570038326_aa9k9",
+          "name": "Indian Buffet (placeholder)",
+          "macros": {
+            "protein": 50,
+            "fiber": 10,
+            "carbs": 115,
+            "calories": 1155,
+            "fat": 55,
+            "satFat": 20,
+            "sodium": 2400,
+            "sugar": 14,
+            "calcium": 250,
+            "vitD": 0.5,
+            "insulin": 12
+          },
+          "time": "12:47",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
         }
       ]
     },
