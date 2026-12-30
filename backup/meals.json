@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-29T22:47:23.511Z",
+  "exported": "2026-12-30T00:20:37.494Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28176,7 +28176,7 @@
           "id": "m_1798570038326_aa9k9",
           "name": "Indian Buffet (placeholder)",
           "macros": {
-            "protein": 50,
+            "protein": 60,
             "fiber": 10,
             "carbs": 115,
             "calories": 1155,
@@ -28221,6 +28221,25 @@
             "iob": 3.8,
             "bsAtDose": 81
           }
+        },
+        {
+          "id": "m_1798584445706_olldy",
+          "name": "Optimum Nutrition Protein half",
+          "macros": {
+            "protein": 24,
+            "fiber": 0,
+            "carbs": 8,
+            "calories": 240,
+            "fat": 3,
+            "satFat": 2,
+            "sodium": 260,
+            "sugar": 2,
+            "calcium": 260,
+            "vitD": 0,
+            "insulin": 0
+          },
+          "time": "16:47",
+          "starred": false
         }
       ]
     },
