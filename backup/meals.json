@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-30T00:20:37.494Z",
+  "exported": "2026-12-30T03:39:33.824Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28240,6 +28240,31 @@
           },
           "time": "16:47",
           "starred": false
+        },
+        {
+          "id": "m_1798591295201_64msd",
+          "name": "Frozen Sausage Pizza (whole) + 3oz Cheddar",
+          "macros": {
+            "protein": 69,
+            "fiber": 3,
+            "carbs": 110,
+            "calories": 1330,
+            "fat": 70,
+            "satFat": 34,
+            "sodium": 2490,
+            "sugar": 12,
+            "calcium": 1380,
+            "vitD": 2.6,
+            "insulin": 14
+          },
+          "time": "18:41",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0.4,
+            "bsAtDose": null
+          }
         }
       ]
     },
