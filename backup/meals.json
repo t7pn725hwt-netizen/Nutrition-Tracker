@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-31T19:25:08.981Z",
+  "exported": "2026-12-31T19:46:40.431Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28355,6 +28355,28 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1798745116226_gzo80",
+          "name": "Humalog Correction",
+          "macros": {
+            "protein": 0,
+            "fiber": 0,
+            "carbs": 0,
+            "calories": 0,
+            "fat": 0,
+            "satFat": 0,
+            "sodium": 0,
+            "sugar": 0,
+            "calcium": 0,
+            "vitD": 0,
+            "insulin": 12
+          },
+          "time": "13:25",
+          "starred": false,
+          "doseLog": {
             "bsAtDose": null
           }
         }
