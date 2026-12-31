@@ -1,5 +1,5 @@
 {
-  "exported": "2026-12-31T18:43:51.618Z",
+  "exported": "2026-12-31T19:25:08.981Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28330,6 +28330,33 @@
           },
           "time": "17:08",
           "starred": false
+        }
+      ],
+      "2026-12-31": [
+        {
+          "id": "m_1798742674910_xkyrh",
+          "name": "All-You-Can-Eat Sushi (placeholder)",
+          "macros": {
+            "protein": 55,
+            "fiber": 6,
+            "carbs": 148,
+            "calories": 1125,
+            "fat": 35,
+            "satFat": 6,
+            "sodium": 2600,
+            "sugar": 22,
+            "calcium": 120,
+            "vitD": 8,
+            "insulin": 12
+          },
+          "time": "12:44",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
         }
       ]
     },
