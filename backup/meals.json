@@ -1,5 +1,5 @@
 {
-  "exported": "2027-01-01T16:13:42.268Z",
+  "exported": "2027-01-01T19:00:01.033Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28446,6 +28446,33 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 2.7,
+            "bsAtDose": null
+          }
+        }
+      ],
+      "2027-01-01": [
+        {
+          "id": "m_1798820033328_40dy3",
+          "name": "Trader Joe's Quiche (2/3)",
+          "macros": {
+            "protein": 29,
+            "fiber": 1,
+            "carbs": 39,
+            "calories": 675,
+            "fat": 44,
+            "satFat": 25,
+            "sodium": 940,
+            "sugar": 4,
+            "calcium": 360,
+            "vitD": 2.1,
+            "insulin": 8
+          },
+          "time": "10:13",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
             "bsAtDose": null
           }
         }
