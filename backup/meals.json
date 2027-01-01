@@ -1,5 +1,5 @@
 {
-  "exported": "2027-01-01T19:18:17.978Z",
+  "exported": "2027-01-01T21:59:52.474Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28498,6 +28498,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 2.2,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1798837609094_sc9zk",
+          "name": "Kopp's Vanilla Custard (1 small scoop)",
+          "macros": {
+            "protein": 5,
+            "fiber": 0,
+            "carbs": 24,
+            "calories": 230,
+            "fat": 13,
+            "satFat": 8,
+            "sodium": 70,
+            "sugar": 20,
+            "calcium": 150,
+            "vitD": 0.5,
+            "insulin": 4
+          },
+          "time": "15:06",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 3.5,
             "bsAtDose": null
           }
         }
