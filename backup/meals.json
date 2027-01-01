@@ -1,5 +1,5 @@
 {
-  "exported": "2027-01-01T19:00:01.033Z",
+  "exported": "2027-01-01T19:18:17.978Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28473,6 +28473,31 @@
             "preBolus": "10min",
             "activityAfter": false,
             "iob": 0,
+            "bsAtDose": null
+          }
+        },
+        {
+          "id": "m_1798830460115_4qeeb",
+          "name": "Queso with Carnitas & Tortilla Chips (restaurant appetizer)",
+          "macros": {
+            "protein": 18,
+            "fiber": 3,
+            "carbs": 55,
+            "calories": 720,
+            "fat": 42,
+            "satFat": 16,
+            "sodium": 980,
+            "sugar": 3,
+            "calcium": 280,
+            "vitD": 0,
+            "insulin": 7
+          },
+          "time": "13:07",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 2.2,
             "bsAtDose": null
           }
         }
