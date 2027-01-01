@@ -1,5 +1,5 @@
 {
-  "exported": "2027-01-01T01:32:03.194Z",
+  "exported": "2027-01-01T01:35:06.900Z",
   "version": "v1",
   "data": {
     "meals": {
@@ -28398,6 +28398,31 @@
           },
           "time": "19:25",
           "starred": false
+        },
+        {
+          "id": "m_1798767276890_41t46",
+          "name": "Spinach Artichoke Dip (full box) + 20 Tortilla Chips",
+          "macros": {
+            "protein": 20,
+            "fiber": 3,
+            "carbs": 50,
+            "calories": 570,
+            "fat": 37,
+            "satFat": 14,
+            "sodium": 1200,
+            "sugar": 1,
+            "calcium": 450,
+            "vitD": 0,
+            "insulin": 12
+          },
+          "time": "19:34",
+          "starred": false,
+          "doseLog": {
+            "preBolus": "10min",
+            "activityAfter": false,
+            "iob": 0,
+            "bsAtDose": null
+          }
         }
       ]
     },
